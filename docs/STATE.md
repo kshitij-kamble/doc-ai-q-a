@@ -12,8 +12,18 @@ _Empty._
 
 ## Recent decisions
 
-_None._
+- [0006. Server-Sent Events for streaming answers](adr/0006-sse-answer-streaming.md) — accepted
+- [0005. OpenAI API for embeddings and answer generation](adr/0005-openai-embeddings-and-chat.md) — accepted
+- [0004. BullMQ on Redis for asynchronous ingestion](adr/0004-bullmq-ingestion-queue.md) — accepted
+- [0003. PostgreSQL with pgvector as the single data store](adr/0003-postgresql-pgvector.md) — accepted
+- [0002. NestJS for the API and ingestion workers](adr/0002-nestjs-backend.md) — accepted
 
 ## Recent activity
 
+- 2026-12-07 — ADR 0006 accepted: Server-Sent Events for streaming answers
+- 2026-12-07 — ADR 0005 accepted: OpenAI API for embeddings and answer generation
+- 2026-12-07 — ADR 0004 accepted: BullMQ on Redis for asynchronous ingestion
+- 2026-12-07 — ADR 0003 accepted: PostgreSQL with pgvector as the single data store
+- 2026-12-07 — ADR 0002 accepted: NestJS for the API and ingestion workers
+- 2026-12-07 — ADR 0001 accepted: React + TypeScript SPA for the frontend
 - 2026-12-07 — Project bootstrapped from claude-project-starter

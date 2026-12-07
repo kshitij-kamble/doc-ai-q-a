@@ -2,4 +2,10 @@
 
 Newest first. One line per event. Not for commits — see `git log`.
 
+- 2026-12-07 — ADR 0006 accepted: Server-Sent Events for streaming answers
+- 2026-12-07 — ADR 0005 accepted: OpenAI API for embeddings and answer generation
+- 2026-12-07 — ADR 0004 accepted: BullMQ on Redis for asynchronous ingestion
+- 2026-12-07 — ADR 0003 accepted: PostgreSQL with pgvector as the single data store
+- 2026-12-07 — ADR 0002 accepted: NestJS for the API and ingestion workers
+- 2026-12-07 — ADR 0001 accepted: React + TypeScript SPA for the frontend
 - 2026-12-07 — Project bootstrapped from claude-project-starter
