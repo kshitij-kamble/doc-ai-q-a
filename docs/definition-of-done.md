@@ -14,3 +14,28 @@ the item's own section. An unmet gate blocks `done`.
 - [ ] No secrets or API keys in code, logs or fixtures; new config is in `.env.example`.
 
 <!-- Per-item sections go below this line: ## <id> — <slug>  (`<tag>`) -->
+
+## b-20261207-001 — auth-and-user-scoping  (`feature`)
+
+- [ ] Auth-method ADR accepted.
+- [ ] Passwords hashed with argon2 or bcrypt.
+- [ ] Scoping enforced in one place (a guard or repository layer), not per handler.
+
+## b-20261207-002 — scanned-pdf-detection  (`feature`)
+
+- [ ] A scanned-PDF fixture in the ingest tests.
+
+## b-20261207-003 — retrieval-eval-set  (`feature`)
+
+- [ ] At least 30 cases across at least 3 PDFs.
+- [ ] Baseline score recorded in the arc's reconcile.
+
+## b-20261207-004 — usage-quotas  (`feature`)
+
+- [ ] Enforced as Nest guards or pipes before any queueing or OpenAI call.
+- [ ] Tests for each limit.
+
+## b-20261207-005 — first-vertical-slice  (`feature`)
+
+- [ ] Verified end to end with a real 20-page PDF.
+- [ ] Ingest time noted against the 10-second goal in the README.

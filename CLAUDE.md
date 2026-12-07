@@ -3,7 +3,7 @@
 A retrieval-augmented generation app: users upload PDFs and ask questions, getting streamed answers (Server-Sent Events) with citations that highlight the exact passages in a PDF viewer. Ingestion (parse → chunk → embed) runs asynchronously on BullMQ workers; retrieval is hybrid (keyword + vector) with reranking. Each user's data is isolated, with usage quotas and validated uploads.
 
 **Stack: React + TypeScript (frontend), NestJS (API + BullMQ workers on Redis), PostgreSQL with pgvector, OpenAI API (embeddings + chat).** Record each hard-to-reverse stack choice as an ADR
-(`/decision new`) before building on it, then fill in *Commands* below.
+(`/decision new`) before building on it.
 
 ## Start of session
 
@@ -12,7 +12,19 @@ It's regenerated automatically; never hand-edit it.
 
 ## Commands
 
-_To be filled in once the stack is chosen (install, dev server, test, lint, typecheck, build)._
+pnpm workspaces monorepo (ADR 0007): `apps/web` (Vite + React), `apps/api` (NestJS API + workers),
+`packages/shared` (contracts used by both). Node >= 24, pnpm 10. Run from the repo root.
+
+- Install: `pnpm install`
+- Postgres + Redis: `cp .env.example .env && pnpm db:up` (host ports 5433 / 6380), stop with `pnpm db:down`
+- Dev servers: `pnpm dev` (web on :5173, API on :3000)
+- Test: `pnpm test` (Vitest); API e2e: `pnpm --filter @doc-ai/api test:e2e`
+- Lint/format: `pnpm lint` / `pnpm lint:fix` (Biome, ADR 0008)
+- Typecheck: `pnpm typecheck`
+- Build: `pnpm build`
+- Everything CI runs: `pnpm verify`
+
+Biome's `useImportType` is off in `apps/api`: `import type` on an injected class breaks Nest DI.
 
 ## Domain
 

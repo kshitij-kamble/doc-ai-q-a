@@ -22,7 +22,16 @@ Early setup. See [`docs/STATE.md`](docs/STATE.md) for what's in flight and
 
 ## Getting started
 
-_To be written once the app is scaffolded (install, env vars, Postgres/Redis, dev servers)._
+Requires Node 24+, pnpm 10 and Docker.
+
+```sh
+pnpm install
+cp .env.example .env      # add your OPENAI_API_KEY
+pnpm db:up                # Postgres + pgvector on :5433, Redis on :6380
+pnpm dev                  # web on http://localhost:5173, API on http://localhost:3000
+```
+
+`pnpm verify` runs lint, typecheck, tests and build.
 
 ## Project docs
 

@@ -8,18 +8,28 @@ _None._
 
 ## Backlog
 
-_Empty._
+open: 5 · in-progress: 0 · done: 0 · dropped: 0
+
+**Open**
+
+- `b-20261207-001` **Accounts and per-user data scoping** (feature) #2
+- `b-20261207-002` **Detect PDFs with no text layer** (feature) #3
+- `b-20261207-003` **Retrieval evaluation set and `pnpm eval`** (feature) #4
+- `b-20261207-004` **Per-user upload and question quotas** (feature) #5
+- `b-20261207-005` **Upload → ingest → ask → streamed cited answer** (feature) #6
 
 ## Recent decisions
 
+- [0008. Biome for linting and formatting](adr/0008-biome-lint-format.md) — accepted
+- [0007. Monorepo with pnpm workspaces](adr/0007-pnpm-workspaces-monorepo.md) — accepted
 - [0006. Server-Sent Events for streaming answers](adr/0006-sse-answer-streaming.md) — accepted
 - [0005. OpenAI API for embeddings and answer generation](adr/0005-openai-embeddings-and-chat.md) — accepted
 - [0004. BullMQ on Redis for asynchronous ingestion](adr/0004-bullmq-ingestion-queue.md) — accepted
-- [0003. PostgreSQL with pgvector as the single data store](adr/0003-postgresql-pgvector.md) — accepted
-- [0002. NestJS for the API and ingestion workers](adr/0002-nestjs-backend.md) — accepted
 
 ## Recent activity
 
+- 2026-12-07 — ADR 0008 accepted: Biome for linting and formatting
+- 2026-12-07 — ADR 0007 accepted: Monorepo with pnpm workspaces
 - 2026-12-07 — ADR 0006 accepted: Server-Sent Events for streaming answers
 - 2026-12-07 — ADR 0005 accepted: OpenAI API for embeddings and answer generation
 - 2026-12-07 — ADR 0004 accepted: BullMQ on Redis for asynchronous ingestion
