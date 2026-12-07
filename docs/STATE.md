@@ -8,7 +8,15 @@ _None._
 
 ## Backlog
 
-_Empty._
+open: 5 · in-progress: 0 · done: 0 · dropped: 0
+
+**Open**
+
+- `b-20261207-001` **Accounts and per-user data scoping** (feature) #2
+- `b-20261207-002` **Detect PDFs with no text layer** (feature) #3
+- `b-20261207-003` **Retrieval evaluation set and `pnpm eval`** (feature) #4
+- `b-20261207-004` **Per-user upload and question quotas** (feature) #5
+- `b-20261207-005` **Upload → ingest → ask → streamed cited answer** (feature) #6
 
 ## Recent decisions
 
