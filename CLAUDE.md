@@ -43,4 +43,4 @@ each to a line or two.
 
 - Branches: `<name>/<type>/<topic>`, e.g. `tobu/feat/<topic>`. PRs target `main`.
 - Commits for a backlog item reference its issue (`… (#N)`); the finishing PR says `Closes #N`.
-- The GitHub repo is private, but treat issues and docs as shareable: no secrets.
+- The GitHub repo is public. Put nothing secret in issues, commits or docs.
