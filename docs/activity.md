@@ -2,6 +2,8 @@
 
 Newest first. One line per event. Not for commits — see `git log`.
 
+- 2026-12-07 — ADR 0008 accepted: Biome for linting and formatting
+- 2026-12-07 — ADR 0007 accepted: Monorepo with pnpm workspaces
 - 2026-12-07 — ADR 0006 accepted: Server-Sent Events for streaming answers
 - 2026-12-07 — ADR 0005 accepted: OpenAI API for embeddings and answer generation
 - 2026-12-07 — ADR 0004 accepted: BullMQ on Redis for asynchronous ingestion

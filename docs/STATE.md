@@ -12,14 +12,16 @@ _Empty._
 
 ## Recent decisions
 
+- [0008. Biome for linting and formatting](adr/0008-biome-lint-format.md) — accepted
+- [0007. Monorepo with pnpm workspaces](adr/0007-pnpm-workspaces-monorepo.md) — accepted
 - [0006. Server-Sent Events for streaming answers](adr/0006-sse-answer-streaming.md) — accepted
 - [0005. OpenAI API for embeddings and answer generation](adr/0005-openai-embeddings-and-chat.md) — accepted
 - [0004. BullMQ on Redis for asynchronous ingestion](adr/0004-bullmq-ingestion-queue.md) — accepted
-- [0003. PostgreSQL with pgvector as the single data store](adr/0003-postgresql-pgvector.md) — accepted
-- [0002. NestJS for the API and ingestion workers](adr/0002-nestjs-backend.md) — accepted
 
 ## Recent activity
 
+- 2026-12-07 — ADR 0008 accepted: Biome for linting and formatting
+- 2026-12-07 — ADR 0007 accepted: Monorepo with pnpm workspaces
 - 2026-12-07 — ADR 0006 accepted: Server-Sent Events for streaming answers
 - 2026-12-07 — ADR 0005 accepted: OpenAI API for embeddings and answer generation
 - 2026-12-07 — ADR 0004 accepted: BullMQ on Redis for asynchronous ingestion
