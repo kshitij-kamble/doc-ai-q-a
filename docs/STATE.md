@@ -8,11 +8,7 @@ _None._
 
 ## Backlog
 
-open: 10 · in-progress: 1 · done: 0 · dropped: 0
-
-**In progress**
-
-- `b-20261207-001` **Accounts and per-user data scoping** (feature) #2 → 2026-12-08-auth-and-user-scoping
+open: 10 · in-progress: 0 · done: 1 · dropped: 0
 
 **Open**
 
@@ -37,6 +33,7 @@ open: 10 · in-progress: 1 · done: 0 · dropped: 0
 
 ## Recent activity
 
+- 2026-12-09 — Backlog b-20261207-001 done: accounts and per-user data scoping (#15)
 - 2026-12-09 — Arc auth-and-user-scoping reconciled; 6 punted items added (#9-#14); rule user-owned-tables
 - 2026-12-09 — ADR 0012 accepted: Use @nestjs/authentication's scrypt PasswordHasher (supersedes 0009's hashing)
 - 2026-12-09 — ADR 0011 accepted: Kysely for data access and migrations
@@ -46,4 +43,3 @@ open: 10 · in-progress: 1 · done: 0 · dropped: 0
 - 2026-12-07 — ADR 0007 accepted: Monorepo with pnpm workspaces
 - 2026-12-07 — ADR 0006 accepted: Server-Sent Events for streaming answers
 - 2026-12-07 — ADR 0005 accepted: OpenAI API for embeddings and answer generation
-- 2026-12-07 — ADR 0004 accepted: BullMQ on Redis for asynchronous ingestion
