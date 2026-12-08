@@ -52,6 +52,31 @@
           }
         }
       }
+    },
+    {
+      "includes": ["apps/api/src/**", "!apps/api/src/db/**", "!apps/api/src/auth/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": [
+                      "**/db/database.constants*",
+                      "**/db/migrate*",
+                      "./database.constants*",
+                      "./migrate*"
+                    ],
+                    "message": "Feature code reaches the database only through ScopedDb (ADR 0010). The raw Kysely instance is for db/ and auth/."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
     }
   ]
 }

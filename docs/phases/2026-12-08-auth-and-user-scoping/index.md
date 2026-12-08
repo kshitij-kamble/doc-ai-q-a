@@ -3,7 +3,7 @@ topic: auth-and-user-scoping
 started: 2026-12-08
 updated: 2026-12-09
 backlog: b-20261207-001
-status: align
+status: implement
 ---
 
 # auth-and-user-scoping

@@ -17,8 +17,9 @@ pnpm workspaces monorepo (ADR 0007): `apps/web` (Vite + React), `apps/api` (Nest
 
 - Install: `pnpm install`
 - Postgres + Redis: `cp .env.example .env && pnpm db:up` (host ports 5433 / 6380), stop with `pnpm db:down`
+- Migrate: `pnpm db:migrate` (creates the owner/app roles, then migrates; ADR 0010). Dev reset: `pnpm db:reset`
 - Dev servers: `pnpm dev` (web on :5173, API on :3000)
-- Test: `pnpm test` (Vitest); API e2e: `pnpm --filter @doc-ai/api test:e2e`
+- Test: `pnpm test` (Vitest); API e2e: `pnpm --filter @doc-ai/api test:e2e` (needs `pnpm db:up`; makes throwaway databases)
 - Lint/format: `pnpm lint` / `pnpm lint:fix` (Biome, ADR 0008)
 - Typecheck: `pnpm typecheck`
 - Build: `pnpm build`
