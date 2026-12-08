@@ -2,6 +2,7 @@
 
 Newest first. One line per event. Not for commits — see `git log`.
 
+- 2026-12-09 — Backlog b-20261207-001 done: accounts and per-user data scoping (#15)
 - 2026-12-09 — Arc auth-and-user-scoping reconciled; 6 punted items added (#9-#14); rule user-owned-tables
 - 2026-12-09 — ADR 0012 accepted: Use @nestjs/authentication's scrypt PasswordHasher (supersedes 0009's hashing)
 - 2026-12-09 — ADR 0011 accepted: Kysely for data access and migrations

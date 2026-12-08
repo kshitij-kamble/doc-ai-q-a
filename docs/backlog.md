@@ -7,7 +7,7 @@ Item format, tags and statuses: `.claude/skills/backlog/SKILL.md`.
 
 ## auth-and-user-scoping  <!-- id: b-20261207-001 -->
 - **tag:** feature
-- **status:** in-progress
+- **status:** done — session-cookie auth + ScopedDb/RLS scoping shipped in #15
 - **created:** 2026-12-07
 - **linked-phase:** 2026-12-08-auth-and-user-scoping
 - **issue:** #2
