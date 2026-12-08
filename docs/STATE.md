@@ -4,15 +4,20 @@
 
 ## Active arcs
 
-_None._
+| Topic | Phase | Updated | Backlog |
+|---|---|---|---|
+| [auth-and-user-scoping](phases/2026-12-08-auth-and-user-scoping/index.md) | brainstorm | 2026-12-08 | b-20261207-001 |
 
 ## Backlog
 
-open: 5 · in-progress: 0 · done: 0 · dropped: 0
+open: 4 · in-progress: 1 · done: 0 · dropped: 0
+
+**In progress**
+
+- `b-20261207-001` **Accounts and per-user data scoping** (feature) #2 → 2026-12-08-auth-and-user-scoping
 
 **Open**
 
-- `b-20261207-001` **Accounts and per-user data scoping** (feature) #2
 - `b-20261207-002` **Detect PDFs with no text layer** (feature) #3
 - `b-20261207-003` **Retrieval evaluation set and `pnpm eval`** (feature) #4
 - `b-20261207-004` **Per-user upload and question quotas** (feature) #5
@@ -20,14 +25,17 @@ open: 5 · in-progress: 0 · done: 0 · dropped: 0
 
 ## Recent decisions
 
+- [0011. Kysely for data access and migrations](adr/0011-kysely-data-access.md) — accepted
+- [0010. Per-user scoping: scoped data access plus Postgres row-level security](adr/0010-per-user-scoping-with-rls.md) — accepted
+- [0009. Session-cookie authentication with Argon2id passwords](adr/0009-session-cookie-auth.md) — accepted
 - [0008. Biome for linting and formatting](adr/0008-biome-lint-format.md) — accepted
 - [0007. Monorepo with pnpm workspaces](adr/0007-pnpm-workspaces-monorepo.md) — accepted
-- [0006. Server-Sent Events for streaming answers](adr/0006-sse-answer-streaming.md) — accepted
-- [0005. OpenAI API for embeddings and answer generation](adr/0005-openai-embeddings-and-chat.md) — accepted
-- [0004. BullMQ on Redis for asynchronous ingestion](adr/0004-bullmq-ingestion-queue.md) — accepted
 
 ## Recent activity
 
+- 2026-12-09 — ADR 0011 accepted: Kysely for data access and migrations
+- 2026-12-09 — ADR 0010 accepted: Per-user scoping: scoped data access plus Postgres row-level security
+- 2026-12-09 — ADR 0009 accepted: Session-cookie authentication with Argon2id passwords
 - 2026-12-07 — ADR 0008 accepted: Biome for linting and formatting
 - 2026-12-07 — ADR 0007 accepted: Monorepo with pnpm workspaces
 - 2026-12-07 — ADR 0006 accepted: Server-Sent Events for streaming answers
@@ -35,5 +43,3 @@ open: 5 · in-progress: 0 · done: 0 · dropped: 0
 - 2026-12-07 — ADR 0004 accepted: BullMQ on Redis for asynchronous ingestion
 - 2026-12-07 — ADR 0003 accepted: PostgreSQL with pgvector as the single data store
 - 2026-12-07 — ADR 0002 accepted: NestJS for the API and ingestion workers
-- 2026-12-07 — ADR 0001 accepted: React + TypeScript SPA for the frontend
-- 2026-12-07 — Project bootstrapped from claude-project-starter

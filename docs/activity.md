@@ -2,6 +2,9 @@
 
 Newest first. One line per event. Not for commits — see `git log`.
 
+- 2026-12-09 — ADR 0011 accepted: Kysely for data access and migrations
+- 2026-12-09 — ADR 0010 accepted: Per-user scoping: scoped data access plus Postgres row-level security
+- 2026-12-09 — ADR 0009 accepted: Session-cookie authentication with Argon2id passwords
 - 2026-12-07 — ADR 0008 accepted: Biome for linting and formatting
 - 2026-12-07 — ADR 0007 accepted: Monorepo with pnpm workspaces
 - 2026-12-07 — ADR 0006 accepted: Server-Sent Events for streaming answers
