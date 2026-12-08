@@ -1,9 +1,9 @@
 # 0004. BullMQ on Redis for asynchronous ingestion
 
-- Status: accepted
-- Date: 2026-12-07
+- Status: superseded
+- Date: 2026-12-09
 - Supersedes: —
-- Superseded-by: —
+- Superseded-by: 0013
 
 ## Context
 

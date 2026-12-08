@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nestjs",
+  "installCommand": "pnpm install --filter @doc-ai/api...",
+  "buildCommand": "pnpm --filter @doc-ai/shared build && pnpm --filter @doc-ai/api build"
+}
