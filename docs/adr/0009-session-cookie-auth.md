@@ -3,7 +3,7 @@
 - Status: accepted
 - Date: 2026-12-09
 - Supersedes: —
-- Superseded-by: —
+- Superseded-by: 0012 (password hashing only; the rest stands)
 
 ## Context
 
