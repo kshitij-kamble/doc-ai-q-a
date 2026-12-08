@@ -18,7 +18,7 @@ the item's own section. An unmet gate blocks `done`.
 ## b-20261207-001 — auth-and-user-scoping  (`feature`)
 
 - [ ] Auth-method ADR accepted.
-- [ ] Passwords hashed with argon2 or bcrypt.
+- [ ] Passwords hashed with Argon2id, scrypt or bcrypt at OWASP parameters (ADR 0012: scrypt).
 - [ ] Scoping enforced in one place (a guard or repository layer), not per handler.
 
 ## b-20261207-002 — scanned-pdf-detection  (`feature`)

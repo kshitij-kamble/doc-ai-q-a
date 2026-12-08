@@ -15,7 +15,9 @@
     "format": "biome format --write .",
     "verify": "biome ci . && pnpm build && pnpm typecheck && pnpm test",
     "db:up": "docker compose up -d",
-    "db:down": "docker compose down"
+    "db:down": "docker compose down",
+    "db:migrate": "pnpm --filter @doc-ai/shared build && pnpm --filter @doc-ai/api db:migrate",
+    "db:reset": "pnpm --filter @doc-ai/shared build && pnpm --filter @doc-ai/api db:reset"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10"

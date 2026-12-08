@@ -18,6 +18,19 @@ jobs:
     name: Lint, build, typecheck, test
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    services:
+      # Same image as docker-compose.yml. The e2e tests create and drop their own databases.
+      postgres:
+        image: pgvector/pgvector:pg17
+        env:
+          POSTGRES_USER: docai
+          POSTGRES_PASSWORD: docai
+          POSTGRES_DB: docai
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U docai"
+          --health-interval 5s
+          --health-retries 10
     steps:
       - uses: actions/checkout@v7
 
@@ -45,3 +58,8 @@ jobs:
 
       - name: API e2e tests
         run: pnpm --filter @doc-ai/api test:e2e
+        env:
+          # Throwaway CI credentials, matching the service above (ADR 0010 roles).
+          DATABASE_ADMIN_URL: postgres://docai:docai@localhost:5432/docai
+          DATABASE_OWNER_URL: postgres://doc_ai_owner:doc_ai_owner@localhost:5432/docai
+          DATABASE_URL: postgres://doc_ai_app:doc_ai_app@localhost:5432/docai
