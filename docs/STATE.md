@@ -4,13 +4,11 @@
 
 ## Active arcs
 
-| Topic | Phase | Updated | Backlog |
-|---|---|---|---|
-| [auth-and-user-scoping](phases/2026-12-08-auth-and-user-scoping/index.md) | align | 2026-12-09 | b-20261207-001 |
+_None._
 
 ## Backlog
 
-open: 4 · in-progress: 1 · done: 0 · dropped: 0
+open: 10 · in-progress: 1 · done: 0 · dropped: 0
 
 **In progress**
 
@@ -22,6 +20,12 @@ open: 4 · in-progress: 1 · done: 0 · dropped: 0
 - `b-20261207-003` **Retrieval evaluation set and `pnpm eval`** (feature) #4
 - `b-20261207-004` **Per-user upload and question quotas** (feature) #5
 - `b-20261207-005` **Upload → ingest → ask → streamed cited answer** (feature) #6
+- `b-20261209-001` **Rate-limit login and signup** (feature) #9
+- `b-20261209-002` **Password reset by email** (feature) #10
+- `b-20261209-003` **Verify email addresses** (feature) #11
+- `b-20261209-004` **Sessions list and sign out everywhere** (feature) #12
+- `b-20261209-005` **Delete account and all its data** (feature) #13
+- `b-20261209-006` **Component tests for the web app** (tech-debt) #14
 
 ## Recent decisions
 
@@ -33,6 +37,7 @@ open: 4 · in-progress: 1 · done: 0 · dropped: 0
 
 ## Recent activity
 
+- 2026-12-09 — Arc auth-and-user-scoping reconciled; 6 punted items added (#9-#14); rule user-owned-tables
 - 2026-12-09 — ADR 0012 accepted: Use @nestjs/authentication's scrypt PasswordHasher (supersedes 0009's hashing)
 - 2026-12-09 — ADR 0011 accepted: Kysely for data access and migrations
 - 2026-12-09 — ADR 0010 accepted: Per-user scoping: scoped data access plus Postgres row-level security
@@ -42,4 +47,3 @@ open: 4 · in-progress: 1 · done: 0 · dropped: 0
 - 2026-12-07 — ADR 0006 accepted: Server-Sent Events for streaming answers
 - 2026-12-07 — ADR 0005 accepted: OpenAI API for embeddings and answer generation
 - 2026-12-07 — ADR 0004 accepted: BullMQ on Redis for asynchronous ingestion
-- 2026-12-07 — ADR 0003 accepted: PostgreSQL with pgvector as the single data store

@@ -54,3 +54,63 @@ Limits on uploads (file size, page count, document count) and questions per day.
 - **title:** Upload → ingest → ask → streamed cited answer
 
 The end-to-end path: upload a PDF, ingest it asynchronously (parse → chunk → embed), ask a question, and get a streamed answer with citations that jump to the right page.
+
+## login-rate-limiting  <!-- id: b-20261209-001 -->
+- **tag:** feature
+- **status:** open
+- **created:** 2026-12-09
+- **linked-phase:**
+- **issue:** #9
+- **title:** Rate-limit login and signup
+
+Limit login and signup attempts per IP and per email, so passwords can't be brute-forced and scrypt's ~128 MiB per hash can't be used to exhaust memory (ADR 0012).
+
+## password-reset  <!-- id: b-20261209-002 -->
+- **tag:** feature
+- **status:** open
+- **created:** 2026-12-09
+- **linked-phase:**
+- **issue:** #10
+- **title:** Password reset by email
+
+Users who forget their password can reset it through an emailed link. @nestjs/authentication ships PasswordResetService and needs an email-token store plus a mail sender.
+
+## email-verification  <!-- id: b-20261209-003 -->
+- **tag:** feature
+- **status:** open
+- **created:** 2026-12-09
+- **linked-phase:**
+- **issue:** #11
+- **title:** Verify email addresses
+
+Confirm that the user owns their email before it's used for resets or notifications (EmailVerificationService in @nestjs/authentication).
+
+## sign-out-everywhere  <!-- id: b-20261209-004 -->
+- **tag:** feature
+- **status:** open
+- **created:** 2026-12-09
+- **linked-phase:**
+- **issue:** #12
+- **title:** Sessions list and sign out everywhere
+
+Show the user their active sessions (device, last active) and let them end one or all. The store already implements listUserSessions/deleteUserSessions.
+
+## account-deletion  <!-- id: b-20261209-005 -->
+- **tag:** feature
+- **status:** open
+- **created:** 2026-12-09
+- **linked-phase:**
+- **issue:** #13
+- **title:** Delete account and all its data
+
+A user can delete their account. Documents, chunks, chats and sessions go with it (cascades), and so do stored PDF files once uploads exist.
+
+## web-component-tests  <!-- id: b-20261209-006 -->
+- **tag:** tech-debt
+- **status:** open
+- **created:** 2026-12-09
+- **linked-phase:**
+- **issue:** #14
+- **title:** Component tests for the web app
+
+apps/web has no Testing Library setup, so the auth UI was only checked manually (through the proxy with curl). Add Vitest + Testing Library + jsdom and cover the signed-out and signed-in views.
