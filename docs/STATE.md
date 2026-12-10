@@ -25,14 +25,15 @@ open: 10 · in-progress: 0 · done: 1 · dropped: 0
 
 ## Recent decisions
 
+- [0013. Deploy everything on Vercel; Vercel Workflows replace BullMQ](adr/0013-deploy-on-vercel-with-workflows.md) — accepted
 - [0012. Use @nestjs/authentication's scrypt PasswordHasher](adr/0012-builtin-scrypt-password-hasher.md) — accepted
 - [0011. Kysely for data access and migrations](adr/0011-kysely-data-access.md) — accepted
 - [0010. Per-user scoping: scoped data access plus Postgres row-level security](adr/0010-per-user-scoping-with-rls.md) — accepted
 - [0009. Session-cookie authentication with Argon2id passwords](adr/0009-session-cookie-auth.md) — accepted
-- [0008. Biome for linting and formatting](adr/0008-biome-lint-format.md) — accepted
 
 ## Recent activity
 
+- 2026-12-09 — ADR 0013 accepted: Deploy everything on Vercel; Vercel Workflows replace BullMQ (supersedes 0004)
 - 2026-12-09 — Backlog b-20261207-001 done: accounts and per-user data scoping (#15)
 - 2026-12-09 — Arc auth-and-user-scoping reconciled; 6 punted items added (#9-#14); rule user-owned-tables
 - 2026-12-09 — ADR 0012 accepted: Use @nestjs/authentication's scrypt PasswordHasher (supersedes 0009's hashing)
@@ -42,4 +43,3 @@ open: 10 · in-progress: 0 · done: 1 · dropped: 0
 - 2026-12-07 — ADR 0008 accepted: Biome for linting and formatting
 - 2026-12-07 — ADR 0007 accepted: Monorepo with pnpm workspaces
 - 2026-12-07 — ADR 0006 accepted: Server-Sent Events for streaming answers
-- 2026-12-07 — ADR 0005 accepted: OpenAI API for embeddings and answer generation

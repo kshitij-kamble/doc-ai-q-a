@@ -42,10 +42,12 @@ export async function bootstrapRoles(adminUrl: string, ownerUrl: string, appUrl:
       await db.transaction().execute(async (trx) => {
         await sql`select pg_advisory_xact_lock(hashtext('doc_ai_bootstrap_roles'))`.execute(trx);
         const { rows } = await sql`select 1 from pg_roles where rolname = ${user}`.execute(trx);
-        const verb = rows.length ? sql`alter role` : sql`create role`;
-        await sql`${verb} ${role} login nosuperuser nobypassrls nocreatedb nocreaterole password ${sql.lit(password)}`.execute(
-          trx,
-        );
+        // Re-runs only reset the password: Postgres 16+ lets only superusers name
+        // SUPERUSER/BYPASSRLS in ALTER ROLE, and managed hosts (Neon) don't give one.
+        const stmt = rows.length
+          ? sql`alter role ${role} login password ${sql.lit(password)}`
+          : sql`create role ${role} login nosuperuser nobypassrls nocreatedb nocreaterole password ${sql.lit(password)}`;
+        await stmt.execute(trx);
       });
     }
     const database = sql.id(owner.database);
@@ -54,10 +56,17 @@ export async function bootstrapRoles(adminUrl: string, ownerUrl: string, appUrl:
     );
     await sql`grant usage, create on schema public to ${sql.id(OWNER_ROLE)}`.execute(db);
     await sql`grant usage on schema public to ${sql.id(APP_ROLE)}`.execute(db);
-    await sql`alter default privileges for role ${sql.id(OWNER_ROLE)} in schema public
-      grant select, insert, update, delete on tables to ${sql.id(APP_ROLE)}`.execute(db);
   } finally {
     await db.destroy();
+  }
+  // Run as the owner itself: managed hosts (Neon) give the admin CREATEROLE
+  // but not membership in the roles it creates, so it can't alter their defaults.
+  const ownerDb = connect(ownerUrl, 1);
+  try {
+    await sql`alter default privileges in schema public
+      grant select, insert, update, delete on tables to ${sql.id(APP_ROLE)}`.execute(ownerDb);
+  } finally {
+    await ownerDb.destroy();
   }
 }
 

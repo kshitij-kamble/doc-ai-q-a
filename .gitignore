@@ -29,3 +29,6 @@ Thumbs.db
 # Local uploads and eval artifacts
 uploads/
 storage/
+
+# Vercel CLI project links
+.vercel/
